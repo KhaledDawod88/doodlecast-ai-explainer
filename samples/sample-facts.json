@@ -1,0 +1,27 @@
+{
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "published": "2026-11-26",
+  "publisher": "Hugging Face Blog",
+  "kind": "blog",
+  "verification": {
+    "http_status": 200,
+    "checked_on": "2026-11-27",
+    "title_overlap": 1.0,
+    "ok": true
+  },
+  "points": [
+    "It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations.",
+    "Local inference performance changes as models, kernels, and builds evolve.",
+    "We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build.",
+    "The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance."
+  ],
+  "lang": "en",
+  "mode": "auto",
+  "icon_seed": 7,
+  "keywords": [
+    "benchmark",
+    "performance",
+    "llama.cpp"
+  ]
+}
