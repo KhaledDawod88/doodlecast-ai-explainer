@@ -1,0 +1,5 @@
+out/
+.state/
+assets/fonts/
+__pycache__/
+*.pyc
