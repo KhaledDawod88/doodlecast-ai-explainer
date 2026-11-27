@@ -1,0 +1,2 @@
+What is retrieval-augmented generation
+Retrieval-augmented generation (RAG) is a technique that lets a language model look up documents before it answers. It combines a retrieval step with text generation. The retrieved passages are added to the prompt as context. This can reduce answers that are not backed by sources.
