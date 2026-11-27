@@ -1,0 +1,32 @@
+name: build
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Leave empty for mode 1 (find news). Fill to explain your own topic (mode 2)."
+        required: false
+        default: ""
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0
+      - run: pip install -r requirements.txt
+      - name: Mode 1 (default)
+        if: ${{ github.event.inputs.topic == '' }}
+        run: python -m src.main
+      - name: Mode 2 (on demand)
+        if: ${{ github.event.inputs.topic != '' }}
+        env:
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: python -m src.main --topic "$TOPIC"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sketchnote-output
+          path: out/
