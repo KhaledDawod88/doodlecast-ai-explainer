@@ -36,7 +36,7 @@ Outputs land in `out/`: `*.png`, `*.svg`, `*.mp4`, `*.facts.json` and one PNG pe
 Options: `--lang en|ar`, `--max-age-days N`, `--no-video`, `--voice NAME`, `--ignore-seen`.
 
 ## Language
-Mode 1 is in English because the sources are English and the tool does not translate (translation would risk changing facts). Mode 2 supports English and Arabic; Arabic is picked automatically when your text is Arabic.
+English is the default in both modes. Mode 1 always runs in English because the sources are English and the tool does not translate (translation would risk changing facts). Mode 2 supports English and Arabic; it uses English unless your own text is Arabic or you pass `--lang ar`.
 
 ## GitHub Actions
 `.github/workflows/build.yml` runs mode 1 every day, or on demand with a topic, and uploads the PNG, SVG and MP4 as a workflow artifact.
